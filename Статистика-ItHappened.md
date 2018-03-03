@@ -111,15 +111,15 @@
 ## Стало реже
 Атрибуты: DecreasePeriod, Times
 
-Текстовое описание: "Событие "{TrackingName}" происходит чаще за последний(ие) {IncreasePeriod} - {Times} раз"
+Текстовое описание: "Событие "{TrackingName}" происходит реже за последний(ие) {DecreasePeriod} - {Times} раз"
 
-Приоритет: IncreasePeriod.TotalDays \ Times
+Приоритет: DecreasePeriod.TotalDays \ Times
 
 Иллюстрация: график
 
 Функция применимости: TODO.
 
-## Происходит в определённый день недели
+## Происходит в определённые дни недели
 Атрибуты: DaysOfTheWeek, Percentage
 
 Текстовое описание: "В {Percentage}% случаев событие "{TrackingName}" происходит в {DayOfTheWeek}"
@@ -129,3 +129,58 @@
 Иллюстрация: круговая диаграмма
 
 Функция применимости: применимо, если событий в отслеживании больше семи и если хотя бы в один из дней недели происходит по меньшей мере 25% всех событий. DaysOfTheWeek - массив таких дней недели, Percentage - общая доля событий, которые происходят в эти дни недели.
+
+## Происходит в определённое время суток
+Атрибуты: TimeOfTheDay, Percentage
+
+Текстовое описание: "В {Percentage}% случаев событие "{TrackingName}" происходит {TimeOfTheDay}"
+
+Приоритет: Percentage * 0.14
+
+Иллюстрация: круговая диаграмма
+
+Функция применимости: применимо, если событий в отслеживании больше семи и если на одно из времён суток доля событий превышает 70%. TimeOfTheDay - это время суток (ночь, утро, день, вечер), Percentage - доля событий, которые происходят в это время суток.
+
+## Рейтинг стал падать
+Атрибуты: DecreasePeriod, AverageRating, OldAverageRating
+
+Текстовое описание: "За последний {DecreasePeriod} оценка события {TrackingName} с {OldAverageRating} упала до {AverageRating}"
+
+Приоритет: (OldAverageRating - AverageRating) * 10 \ IncreasePeriod.TotalDays
+
+Иллюстрация: график
+
+Функция применимости: TODO
+
+## Рейтинг стал расти
+Атрибуты: IncreasePeriod, AverageRating, OldAverageRating
+
+Текстовое описание: "За последний {IncreasePeriod} оценка события {TrackingName} с {OldAverageRating} поднялась до {AverageRating}"
+
+Приоритет: (AverageRating - OldAverageRating) * 10 \ IncreasePeriod.TotalDays
+
+Иллюстрация: график
+
+Функция применимости: TODO
+
+## Шкала стала расти
+Атрибуты: IncreasePeriod, AverageValue, OldAverageValue
+
+Текстовое описание: "За последний {IncreasePeriod} шкала события {TrackingName} с {OldAverageValue} поднялась до {AverageValue}"
+
+Приоритет: (AverageValue - OldAverageValue) * 10 \ IncreasePeriod.TotalDays
+
+Иллюстрация: график
+
+Функция применимости: TODO
+
+## Шкала начала падать
+Атрибуты: DecreasePeriod, AverageValue, OldAverageValue
+
+Текстовое описание: "За последний {DecreasePeriod} шкала события {TrackingName} с {OldAverageValue} упала до {AverageValue}"
+
+Приоритет: (OldAverageValue - AverageValue) * 10 \ IncreasePeriod.TotalDays
+
+Иллюстрация: график
+
+Функция применимости: TODO
