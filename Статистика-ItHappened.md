@@ -88,26 +88,26 @@
 Функция применимости: применимо, если в отслеживании есть кастомизация рейтинга и количество событий с рейтингом в целевом отслеживании больше 1. AverageRating считается как сумма всех рейтингов в событиях, делённая на количество этих событий.
 
 ### Среднее значение шкалы
-Атрибуты: AverageValue
+Атрибуты: AverageValue, MeasurementUnit
 
-Текстовое описание: "Средний значение шкалы для события "{TrackingName}" равно {AverageValue}"
+Текстовое описание: "Средний значение "{MeasurementUnit}" для события "{TrackingName}" равно {AverageValue}"
 
 Приоритет: 3
 
 Иллюстрация: отсутствует
 
-Функция применимости: применимо, если в отслеживании есть кастомизация шкалы и количество событий со шкалой в целевом отслеживании больше 1. AverageValue считается как сумма всех значений шкалы в событиях, делённая на количество этих событий.
+Функция применимости: применимо, если в отслеживании есть кастомизация шкалы и количество событий со шкалой в целевом отслеживании больше 1. AverageValue считается как сумма всех значений шкалы в событиях, делённая на количество этих событий. MeasurementUnit - единица измерения для шкалы в этом отслеживании
 
 ### Суммарное значение шкалы
-Атрибуты: SumValue
+Атрибуты: SumValue, MeasurementUnit
 
-Текстовое описание: "Сумма значений шкалы для события "{TrackingName}" равна {SumValue}"
+Текстовое описание: "Сумма значений "{MeasurementUnit}" для события "{TrackingName}" равна {SumValue}"
 
 Приоритет: 2
 
 Иллюстрация: отсутствует
 
-Функция применимости: применимо, если в отслеживании есть кастомизация шкалы и количество событий со шкалой в целевом отслеживании больше 1. SumValue считается как сумма всех значений шкалы в событиях.
+Функция применимости: применимо, если в отслеживании есть кастомизация шкалы и количество событий со шкалой в целевом отслеживании больше 1. SumValue считается как сумма всех значений шкалы в событиях, MeasurementUnit - единица измерения для шкалы в этом отслеживании
 
 ### Давно не происходило
 Атрибуты: DaysSinceLastEvent
@@ -187,9 +187,9 @@
 Функция применимости: TODO
 
 ### Шкала стала расти
-Атрибуты: IncreasePeriod, AverageValue, OldAverageValue
+Атрибуты: IncreasePeriod, AverageValue, OldAverageValue, MeasurementUnit
 
-Текстовое описание: "За последний {IncreasePeriod} шкала события {TrackingName} с {OldAverageValue} поднялась до {AverageValue}"
+Текстовое описание: "За последний {IncreasePeriod} величина "{MeasurementUnit}" события {TrackingName} с {OldAverageValue} поднялась до {AverageValue}"
 
 Приоритет: (AverageValue - OldAverageValue) * 10 \ IncreasePeriod.TotalDays
 
@@ -198,9 +198,9 @@
 Функция применимости: TODO
 
 ### Шкала начала падать
-Атрибуты: DecreasePeriod, AverageValue, OldAverageValue
+Атрибуты: DecreasePeriod, AverageValue, OldAverageValue, MeasurementUnit
 
-Текстовое описание: "За последний {DecreasePeriod} шкала события {TrackingName} с {OldAverageValue} упала до {AverageValue}"
+Текстовое описание: "За последний {DecreasePeriod} величина "{MeasurementUnit}" события {TrackingName} с {OldAverageValue} упала до {AverageValue}"
 
 Приоритет: (OldAverageValue - AverageValue) * 10 \ IncreasePeriod.TotalDays
 
