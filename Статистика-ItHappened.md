@@ -173,7 +173,7 @@
 
 Иллюстрация: график
 
-Функция применимости: TODO
+Функция применимости: TODO.
 
 ### Рейтинг стал расти
 Атрибуты: IncreasePeriod, AverageRating, OldAverageRating
