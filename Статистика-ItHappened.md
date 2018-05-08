@@ -56,6 +56,7 @@
 
 ### Корреляция
 Атрибуты: FirstTrackingName, FirstTrackingAttribute, SecondTrackingName, SecondTrackingAttribute, Relation
+
 Текстовое описание: Чем больше {FirstTrackingAttribute} в событиях {FirstTrackingName}, тем {Relation} {SecondTrackingAttribute} в событиях {SecondTrackingName}
 
 Приоритет: 40
@@ -79,6 +80,8 @@
 Атрибуты: WeekWithLargestEventCountFirstDay, WeekWithLargestEventCountLastDay, EventsCount
 
 Текстовое описание: Самая насыщенная событиями неделя была с {WeekWithLargestEventCountFirstDay} до {WeekWithLargestEventCountLastDay}. За её время произошло {EventsCount} событи(е,й,я).
+
+Приоритет: 0.75 * EventsCount
 
 Иллюстрация: Ссылка на историю событий с применённым на WeekWithLargestEventCountFirstDay-WeekWithLargestEventCountLastDay фильтром.
 
