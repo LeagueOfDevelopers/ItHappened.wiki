@@ -234,7 +234,7 @@
 ### Худшее событие
 Атрибуты: WorstRating, WorstEventDate, WorstEventComment
 
-Текстовое описание: "Худшее событие {TrackingName} произошло {WrostEventDate}, вы поставили ему {WorstRating} с комментарием {WrostEventComment}"
+Текстовое описание: "Событие {TrackingName} с самым низким рейтингом {WorstRating} произошло {WrostEventDate} с комментарием {WrostEventComment}"
 
 Приоритет: 10-WorstRating
 
@@ -245,7 +245,7 @@
 ### Лучшее событие
 Атрибуты: BestRating, BestEventDate, BestEventComment
 
-Текстовое описание: "Лучшее событие {TrackingName} произошло {BestEventDate}, вы поставили ему {BestRating} с комментарием {BestEventComment}"
+Текстовое описание: "Событие {TrackingName} с самым высоким рейтингом {BestRating} произошло {BestEventDate} с комментарием {BestEventComment}"
 
 Приоритет: BestRating
 
