@@ -65,6 +65,8 @@
 
 Функция применимости: Применимо, если количество отслеживаемых событий больше 40. TrackingAttribute - это частота события, либо рейтинг, либо значение шкалы. Relation - положительная или отрицательная корреляция. CorrelationCoefficient - абсолютное значение коэффициента корреляции.
 
+Примечание: Корреляция между фактами возникновения событий - корреляция Мэтьюса, корреляция между значениями шкалы - корреляция Спирмена, а корреляция между рейтингом - корреляция тау Кендалла (b модификация, ссылка на википедию: Wikipedia: https://en.wikipedia.org/wiki/Kendall_rank_correlation_coefficient, пример: https://stats.stackexchange.com/questions/261206/kendall-s-tau-b-version-calculation-steps-with-tied-ranks).
+
 ### Самый насыщенный событиями день
 Атрибуты: DayWithLargestEventsCount, EventsCount
 
